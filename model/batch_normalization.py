@@ -14,6 +14,7 @@ class Solution:
         eps: float,
         training: bool,
     ) -> Tuple[List[List[float]], List[float], List[float]]:
+    
         x_arr = np.asarray(x, dtype=np.float64)
         gamma_arr = np.asarray(gamma, dtype=np.float64)
         beta_arr = np.asarray(beta, dtype=np.float64)
